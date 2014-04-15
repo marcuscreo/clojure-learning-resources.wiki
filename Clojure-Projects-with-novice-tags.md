@@ -1,5 +1,6 @@
 List of Clojure github projects with labels that indicate they have work that a beginner could assist with
-Leif Poorman - 4/14/14
+
+(Leif Poorman - 4/14/14 via mailing list)
 
 1. The community may want to attempt to standardize these labels.
 2. Most of the 1,000 projects had no such labels (or no issues at all).  I pessimistically take that to mean that there are lots of issues yet to be found, and a newbie should just find a project in an area they know a lot about, or are interested in, and stress test it.
