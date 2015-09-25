@@ -41,3 +41,4 @@ List of Clojure github projects with labels that indicate they have work that a 
 *  ["https://github.com/gameclosure/hermes" #{"documentation"}]
 *  ["https://github.com/wri/forma-clj" #{"cleanup"}]
 *  ["https://github.com/cgmartin/clj-wamp" #{"docs"}])
+* [clj-rethinkdb](https://github.com/apa512/clj-rethinkdb/issues?q=is%3Aopen+is%3Aissue+label%3Aeasy)
